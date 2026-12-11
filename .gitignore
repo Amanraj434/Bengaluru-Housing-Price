@@ -5,11 +5,10 @@ venv/
 .env
 .ipynb_checkpoints/
 .DS_Store
-# Dataset is available from the Kaggle source documented in README.
+# Raw Kaggle data is available from the URL documented in README.
 data/raw/*.csv
+archive (1)/*.csv
 data/processed/*
 models/*.pkl
 reports/figures/*.png
-reports/model_results/*.json
-
-`narchive (1)/*.csv
+reports/model_results/test_predictions.csv
