@@ -1,11 +1,18 @@
 """Bengaluru house price estimation app."""
 import json
 from pathlib import Path
-import streamlit as st
+import sys
+
 import joblib
-from src.predict import MODEL_PATH, predict_price
+import streamlit as st
 
 ROOT = Path(__file__).resolve().parents[1]
+PROJECT_ROOT = str(ROOT)
+if PROJECT_ROOT not in sys.path:
+    sys.path.insert(0, PROJECT_ROOT)
+
+# Streamlit may put only the app/ directory on sys.path when launched by file path.
+from src.predict import MODEL_PATH, predict_price  # noqa: E402
 st.set_page_config(page_title="Bengaluru House Price Predictor", page_icon="🏠", layout="centered")
 st.title("Bengaluru House Price Predictor")
 st.write("Estimate a property's price with a Linear Regression model trained on Bengaluru listings.")
