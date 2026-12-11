@@ -10,5 +10,4 @@ data/raw/*.csv
 archive (1)/*.csv
 data/processed/*
 models/*.pkl
-reports/figures/*.png
 reports/model_results/test_predictions.csv
