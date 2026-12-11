@@ -1,16 +1,16 @@
 # Bengaluru House Price Prediction Using Linear Regression
 
-An educational end-to-end machine learning project that estimates Bengaluru residential prices in Indian rupees using a scikit-learn Linear Regression pipeline and a lightweight Streamlit app.
+An end-to-end beginner project that predicts Bangalore home prices with a scikit-learn Linear Regression pipeline and a Streamlit application.
 
-## Business problem and objectives
+## Problem and objectives
 
-Home prices vary with size, configuration and location. This project turns historical listings into a beginner-friendly baseline estimate and demonstrates a complete supervised regression workflow: inspect data, clean it, prevent leakage, train, evaluate, interpret and serve predictions.
+House prices depend on area, location, configuration, age, furnishing and property type. This project demonstrates data inspection, cleaning, feature preparation, leakage-safe training, evaluation, model interpretation and interactive prediction.
 
 ## Dataset
 
-The project uses the publicly available [Bengaluru House Price dataset on Kaggle](https://www.kaggle.com/datasets/amitabhajoy/bengaluru-house-price-data), commonly named `Bengaluru_House_Data.csv`. It contains listing fields including area type, availability, location, size, total square feet, bathrooms, balconies and price. Price is measured in lakh rupees.
+The active dataset is the user-supplied `house_prices_bangalore.csv`, now kept at `data/raw/house_prices_bangalore.csv`. It has 1,000 rows and 10 columns: area, location, BHK, bathrooms, balcony count, parking, furnishing, property type, age and price. The supplied file stores price in rupees; preprocessing converts it to lakh rupees (₹100,000 per lakh) for training and display. The source file is preserved unchanged and excluded from Git because its redistribution terms were not supplied.
 
-Put the CSV at `data/raw/Bengaluru_House_Data.csv`. A copy supplied with this workspace is preserved there and excluded from Git because redistribution terms have not been confirmed. If you do not have the file, download it from the Kaggle source above and place it at that path. The original file is never edited.
+To reproduce the project from a clone, copy `house_prices_bangalore.csv` into `data/raw/`. The original `Bengaluru_House_Data.csv` is no longer used for training.
 
 ## Technologies
 
@@ -19,47 +19,46 @@ Python, pandas, NumPy, scikit-learn, Matplotlib, Seaborn, Joblib, Streamlit, Jup
 ## Project architecture
 
 ```text
-data/raw/             Original CSV (kept out of Git)
-data/processed/       Optional generated datasets
+data/raw/             User-supplied source CSV (excluded from Git)
 notebooks/            Five guided analysis and modeling notebooks
 src/                  Cleaning, feature engineering, training and prediction
 models/               Serialized complete pipeline (generated locally)
-reports/figures/      Diagnostic and coefficient plots (generated locally)
-reports/model_results/ Evaluation metrics and coefficient table
+reports/figures/      Diagnostic and coefficient plots
+reports/model_results/ Held-out metrics and coefficients
 app/                  Streamlit interface
-tests/                Small synthetic unit tests
+tests/                Synthetic unit tests and a Streamlit app test
 ```
 
 ## Machine learning workflow
 
-1. Explore shape, schema, missing values, duplicates, distributions, location variation, correlations and potential outliers in `notebooks/01_data_exploration.ipynb`.
-2. Parse square-foot ranges using their midpoint; unparseable unit formats become missing. Extract BHK from `size`, trim location whitespace, coerce numeric columns, remove exact duplicates, and drop records missing essential target or dimensions. Missing bath and balcony values are imputed from training data.
-3. Use price per square foot for exploration only. Since it is derived from the target, it is not a model input. Potential outliers are investigated and not automatically removed just to improve scores.
-4. Split the data into training and test partitions (80/20, `random_state=42`). Fit median numeric imputation, scaling, rare-location grouping (minimum 10 training examples), and one-hot encoding only on training data through a scikit-learn `Pipeline` and `ColumnTransformer`.
-5. Fit `LinearRegression` and evaluate once on held-out test data. The serialized Joblib artifact contains the full preprocessing and model pipeline so inference follows the same schema.
+1. Explore schema, missing values, duplicates, distributions, location variation, correlations and potential outliers in `notebooks/01_data_exploration.ipynb`.
+2. Trim location and category whitespace, parse numeric fields, convert rupees to lakhs, remove exact duplicates, and exclude rows missing the essential target, area, BHK or location. The supplied file currently has no missing fields or exact duplicates.
+3. Keep area, BHK, bathrooms, balconies, parking and property age as numeric predictors. One-hot encode location, furnishing and property type. Price-derived values are not model inputs.
+4. Split data 80/20 with `random_state=42`. Fit imputation, scaling, rare-location grouping and category encoding on the training partition only in a scikit-learn `Pipeline` and `ColumnTransformer`.
+5. Fit Linear Regression and evaluate on the held-out set. Joblib saves the entire preprocessing and model pipeline so prediction uses the same schema.
 
 ## Linear Regression concepts
 
-The dependent variable is listing price in lakh rupees. Independent variables are total square feet, BHK, bathroom count, balcony count and location. The model predicts a weighted sum of the transformed inputs plus an intercept. The intercept is the model's baseline at zero-valued transformed inputs; it is not generally a realistic home price. A coefficient describes the model's conditional association for a feature when other transformed inputs are held fixed. One-hot location coefficients are relative to an omitted reference location. Correlated predictors can make individual coefficients unstable. Coefficients do not establish causation.
+The target is price in lakh rupees. Predictors are area, BHK, bathroom count, balcony count, parking, age, location, furnishing and property type. Linear Regression estimates a weighted sum of transformed predictors plus an intercept. The intercept is a mathematical baseline, not necessarily a realistic home's price. Coefficients describe conditional associations, not causal effects. One-hot category coefficients are relative to an omitted reference category; correlated predictors can make individual coefficients unstable.
 
 Residuals are actual minus predicted prices. MAE is average absolute error in lakhs, MSE is average squared error in lakh-squared units, RMSE is the square root of MSE in lakhs, and R² compares the model with predicting the test-set mean.
 
 ## Actual model performance
 
-Latest run using the supplied CSV, with the held-out test set containing 2,546 listings:
+Latest run on the supplied replacement dataset, with 200 held-out rows:
 
 | Metric | Result |
 |---|---:|
-| MAE | 45.53 lakh |
-| MSE | 16,764.40 lakh² |
-| RMSE | 129.48 lakh |
-| R² | 0.403 |
+| MAE | 26.80 lakh |
+| MSE | 1,095.02 lakh² |
+| RMSE | 33.09 lakh |
+| R² | 0.632 |
 
-These are generated metrics, not targets. They show a baseline with substantial error. Bengaluru prices have nonlinear size and location effects, listing data is noisy, and high-price outliers affect squared-error metrics. The model is a learning project, not an appraisal. Run training to regenerate the exact result files.
+These are measured results, not hardcoded targets. They apply only to this supplied dataset and split; they should not be compared directly with scores from the previous dataset. The small dataset and possibly noisy or synthetic listing values limit generalization. The model is a learning baseline, not a formal appraisal. Run training to regenerate exact results.
 
-## Installation and usage
+## Install and run
 
-Use Python 3.11 or newer and install dependencies in a virtual environment:
+Use Python 3.11 or newer:
 
 ```bash
 python -m venv .venv
@@ -68,23 +67,23 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-Train/evaluate and generate the saved model and reports:
+Copy the supplied dataset to `data/raw/house_prices_bangalore.csv`, then train and generate reports:
 
 ```bash
 python -m src.train
 ```
 
-Launch the application after training:
+Launch the app from the project root:
 
 ```bash
 streamlit run app/app.py
 ```
 
-The app accepts location, area, BHK, bathrooms and balcony count. It displays the estimate in rupees and lakhs and loads evaluation metrics from the generated report.
+The app accepts all nine model features and displays estimated rupees and lakhs. It also reads evaluation metrics from the generated report.
 
 ## Generated evaluation figures
 
-The figures below are generated by `python -m src.train` from the actual held-out predictions and fitted coefficients.
+Training creates held-out prediction and residual charts plus a coefficient chart:
 
 ![Actual versus predicted prices and residual diagnostics](reports/figures/model_diagnostics.png)
 
@@ -92,22 +91,22 @@ The figures below are generated by `python -m src.train` from the actual held-ou
 
 ## Screenshots
 
-The Streamlit app is implemented in `app/app.py`. This environment could not reach the local app server, so an interface screenshot is not available yet. After launching the app on your machine, capture its interface and add it here.
+The app is implemented in `app/app.py`. Capture and add a UI screenshot after launching the app locally.
 
 ## Tests
 
-Run `python -m pytest -q`. Unit tests use small synthetic fixtures and do not train on the real test partition.
+Run `python -m pytest -q`. Unit tests use small synthetic fixtures; the Streamlit app test also checks that imports work when launched outside the project directory.
 
 ## Future improvements
 
-- Compare against regularized and nonlinear regression baselines using cross-validation.
-- Investigate domain-informed outlier handling and property-area definitions.
-- Validate performance by location and price range, and improve prediction uncertainty communication.
-- Add a model card, refreshed data provenance and captured application screenshots.
+- Compare regularized and nonlinear models using training-only cross-validation.
+- Validate with more listings and an independently sourced, documented dataset.
+- Review performance by location, property type and price band.
+- Improve uncertainty communication and add an app screenshot.
 
-## License
+## License and data
 
-Project code is provided under the MIT License. Dataset use and redistribution remain governed by the Kaggle publisher's terms; the CSV is excluded from version control.
+Project code is provided under the MIT License. Dataset redistribution terms were not provided, so the CSV is excluded from Git. The repository README documents the exact local filename required to reproduce the run.
 
 ## Author
 

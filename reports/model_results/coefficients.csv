@@ -1,221 +1,30 @@
 feature,coefficient
-location__location_Chikka Tirupathi,-148.4250715832898
-location__location_Ulsoor,-109.36919926351133
-location__location_Chikkabanavar,-102.325307516603
-location__location_Munnekollal,-98.45140141776908
-location__location_Vishveshwarya Layout,-94.74839967896703
-location__location_Bommasandra Industrial Area,-93.86538714556575
-location__location_Abbigere,-91.74891214678614
-location__location_Bommanahalli,-84.24334002207468
-location__location_ITPL,-84.15007347982379
-location__location_Hoskote,-83.6824163738158
-location__location_Begur,-82.91217240256964
-location__location_Sarjapura - Attibele Road,-81.72618881911733
-location__location_Dommasandra,-79.04669485528274
-location__location_Begur Road,-77.213544643506
-location__location_Neeladri Nagar,-77.04251756835698
-location__location_Horamavu Banaswadi,-76.88355146314359
-location__location_Banjara Layout,-76.60579830446913
-location__location_Gollarapalya Hosahalli,-76.03212709695512
-location__location_NRI Layout,-76.01710329501842
-location__location_Kammasandra,-75.56345588997816
-location__location_Channasandra,-74.98598980123374
-location__location_Battarahalli,-74.58974674737459
-location__location_Kothannur,-74.5587825925355
-location__location_Vidyaranyapura,-73.40094888082531
-location__location_Kaggadasapura,-73.35245361348721
-location__location_Yelenahalli,-72.47139075475991
-location__location_Ananth Nagar,-71.90559911821185
-location__location_Nagasandra,-71.86149976048387
-location__location_Kadugodi,-71.59993563178676
-location__location_Raja Rajeshwari Nagar,-71.4710833530704
-location__location_Gubbalala,-71.29380927036676
-location__location_Singasandra,-71.15164406637558
-location__location_Laggere,-70.96189723201275
-location__location_Old Madras Road,-70.82677388530176
-location__location_Electronic City Phase II,-70.53427956956257
-location__location_Banashankari Stage III,-70.23279719569103
-location__location_Yelahanka,-70.18430789758092
-location__location_Gottigere,-69.89452769157279
-location__location_Rayasandra,-69.58787271578306
-location__location_Kereguddadahalli,-69.18438523130064
-location__location_Bommasandra,-69.12335906622734
-location__location_Doddathoguru,-68.98794405411452
-location__location_Kothanur,-68.94276412662946
-location__location_Anandapura,-68.6836691471333
-location__location_Babusapalaya,-68.6404900621371
-location__location_Horamavu Agara,-68.46367451984736
-location__location_Jigani,-68.23483083458618
-location__location_Kodichikkanahalli,-67.97943920475846
-location__location_Somasundara Palya,-67.57096266795827
-location__location_Chandapura,-67.52499943188673
-location__location_Arekere,-65.89543404701494
-location__location_KR Puram,-65.51654784907241
-location__location_Varthur Road,-65.40008623366502
-location__location_Rajiv Nagar,-65.27240569318785
-location__location_Kanakapura,-64.74827015255332
-location__location_Kalyan nagar,-64.44276068461029
-location__location_Budigere,-64.38785516975766
-location__location_Akshaya Nagar,-63.80583827356908
-location__location_Vittasandra,-63.29160923441322
-location__location_Uttarahalli,-63.01733844295173
-location__location_EPIP Zone,-62.800867725879925
-location__location_Hormavu,-62.43413849018378
-location__location_Mallasandra,-62.42121023813351
-location__location_Poorna Pragna Layout,-62.28367157928965
-location__location_JP Nagar,-62.103173186926114
-location__location_Mahadevpura,-61.848289941127696
-location__location_Banaswadi,-61.622363053404314
-location__location_Thubarahalli,-61.61600299528747
-location__location_Bisuvanahalli,-61.53363735136842
-location__location_Ramamurthy Nagar,-61.43504363390397
-location__location_Hennur,-61.36062710204093
-location__location_Electronics City Phase 1,-61.32396423855982
-location__location_Sonnenahalli,-61.11772650930284
-location__location_Anjanapura,-61.03219032058946
-location__location_Kaikondrahalli,-61.02416875223039
-location__location_Kanakpura Road,-60.940915826736905
-location__location_Thanisandra,-60.612637163161665
-location__location_Sultan Palaya,-60.59300401744002
-location__location_Kannamangala,-60.35118601998591
-location__location_5th Phase JP Nagar,-60.29653520145939
-location__location_Anekal,-60.28149894028342
-location__location_Kasavanhalli,-60.25479872155011
-location__location_9th Phase JP Nagar,-59.4189385212092
-location__location_Hoodi,-59.188159412531654
-location__location_Kengeri,-59.092816254335865
-location__location_Thigalarapalya,-59.082952402566015
-location__location_Varthur,-59.01394654817381
-location__location_TC Palaya,-58.956947818123005
-location__location_Dasanapura,-58.94239168617668
-location__location_Dasarahalli,-58.62167652927145
-location__location_Bhoganhalli,-58.5893468602462
-location__location_8th Phase JP Nagar,-58.54348305945863
-location__location_Rachenahalli,-58.53154342540492
-location__location_Devarachikkanahalli,-58.36007012115003
-location__location_LB Shastri Nagar,-58.27792558292777
-location__location_Kaval Byrasandra,-58.11840489719909
-location__location_Bannerghatta Road,-57.78784640115662
-location__location_Ardendale,-57.69762437400593
-location__location_NGR Layout,-57.547175444410115
-location__location_Hosa Road,-57.51252679367467
-location__location_Green Glen Layout,-57.12044423048056
-location__location_Kudlu Gate,-56.44844277120534
-location__location_Kudlu,-56.43514409862827
-location__location_Electronic City,-56.32776003890889
-location__location_Kumaraswami Layout,-56.13859541779163
-location__location_Kambipura,-56.103162194992805
-location__location_Lingadheeranahalli,-56.09340495752381
-location__location_Talaghattapura,-55.86507110585916
-location__location_Marathahalli,-55.73034349030432
-location__location_Sarjapur,-55.717348182874254
-location__location_Tumkur Road,-55.60635023634158
-location__location_Bellandur,-55.565352391383605
-location__location_Banashankari Stage VI,-55.42549826779885
-location__location_Kalena Agrahara,-55.24331347437194
-location__location_Kogilu,-55.038544500805116
-location__location_Kengeri Satellite Town,-54.72362561417332
-location__location_Bannerghatta,-54.344755135842455
-location__location_Jalahalli East,-54.26848106058445
-location__location_Margondanahalli,-53.79703103682301
-location__location_Subramanyapura,-53.50054697463032
-location__location_Haralur Road,-53.07396089920716
-location__location_Amruthahalli,-52.85094884930838
-location__location_Kodigehaali,-52.801777053942104
-location__location_Murugeshpalya,-52.702372384208864
-location__location_Hosur Road,-52.27612534418498
-location__location_Kaggalipura,-52.1337023403875
-location__location_Ramagondanahalli,-51.9886126248411
-location__location_Panathur,-51.24705898394087
-location__location_Magadi Road,-50.92729187999147
-location__location_BTM Layout,-50.64651387444291
-location__location_Chikkalasandra,-50.60185147814384
-location__location_Mysore Road,-50.167071070951906
-location__location_Hegde Nagar,-49.92865884907372
-location__location_Hennur Road,-49.51808598403223
-location__location_Billekahalli,-49.2544908705332
-location__location_Pai Layout,-48.84490770135808
-location__location_CV Raman Nagar,-48.49014483505864
-location__location_Malleshpalya,-48.445858901012954
-location__location_Sector 2 HSR Layout,-48.36243952380517
-location__location_Garudachar Palya,-48.29323117654244
-location__location_Attibele,-47.41798401792884
-location__location_Kathriguppe,-47.29564800176951
-location__location_Harlur,-47.22834080445157
-location__location_Kenchenahalli,-47.076398506253206
-location__location_HSR Layout,-46.78629688198821
-location__location_Gunjur,-46.604449176021895
-location__location_7th Phase JP Nagar,-46.02532504664661
-location__location_Ambalipura,-45.974113619857164
-location__location_Hulimavu,-45.43337189392452
-location__location_Iblur Village,-45.414429084502
-location__location_Brookefield,-44.07888742001229
-location__location_Devanahalli,-43.07264478610706
-location__location_Prithvi Layout,-42.842089080929284
-location__location_Sarjapur  Road,-42.48586953550503
-location__location_Jalahalli,-41.55489002181345
-location__location_Jakkur,-41.29858376688161
-location__location_Old Airport Road,-40.98205756148049
-location__location_Nagavara,-40.76653647559938
-location__location_Balagere,-38.67900981600825
-location__location_Yeshwanthpur,-38.32364212603836
-location__location_Seegehalli,-37.833559352185866
-location__location_Banashankari,-37.749683884786734
-location__location_Choodasandra,-37.729088194416214
-location__location_ISRO Layout,-37.054799335744775
-location__location_Lakshminarayana Pura,-36.963561508592605
-location__location_Whitefield,-36.7848018948841
-location__location_5th Block Hbr Layout,-36.42052070699765
-location__location_Kammanahalli,-35.09513799629962
-location__location_R.T. Nagar,-34.15314923220515
-location__location_Dodda Nekkundi,-33.6601631012976
-location__location_Sahakara Nagar,-32.0374070664907
-location__location_Karuna Nagar,-30.735871284033408
-location__location_6th Phase JP Nagar,-30.730892099069067
-location__location_Kadubeesanahalli,-27.5770735435095
-location__location_Hebbal,-26.385676478642292
-location__location_Yelachenahalli,-25.92175488102205
-location__location_Nagavarapalya,-25.542187383121515
-location__location_Sanjay nagar,-24.859169729253704
-location__location_Hosakerehalli,-22.95083411694698
-location__location_other,-22.26899314944135
-location__location_OMBR Layout,-21.865845133725383
-location__location_Nagarbhavi,-20.332683210115075
-location__location_Kundalahalli,-19.165768046128367
-location__location_Vijayanagar,-18.72143433802152
-location__location_HBR Layout,-17.936144371909982
-location__location_Padmanabhanagar,-16.40224923902667
-location__location_Ambedkar Nagar,-15.801573845017924
-location__location_Kasturi Nagar,-15.284603744201814
-location__location_Binny Pete,-14.806856897801167
-location__location_Yelahanka New Town,-14.668714905930424
-location__location_HRBR Layout,-11.164139900951438
-location__location_1st Phase JP Nagar,-8.654748464025237
-location__location_Hebbal Kempapura,-5.795052555150009
-numeric__bhk,-5.238770572267044
-location__location_Shivaji Nagar,-0.7686895205845194
-location__location_Sector 7 HSR Layout,-0.22299647040401413
-numeric__balcony,-0.10035938877912724
-location__location_Basavangudi,7.147626593560272
-location__location_Judicial Layout,8.600339651933002
-location__location_Basaveshwara Nagar,10.011615510554726
-location__location_BTM 2nd Stage,14.98994293045301
-location__location_Domlur,18.804135922452595
-location__location_Sarakki Nagar,30.841749297782954
-location__location_2nd Stage Nagarbhavi,34.57979055204122
-location__location_Koramangala,37.759649862750265
-numeric__bath,39.787951564450914
-location__location_Cooke Town,44.53027392227968
-location__location_Frazer Town,44.62931357049788
-location__location_Mahalakshmi Layout,67.75586699430593
-location__location_Dairy Circle,69.65250157316201
-numeric__total_sqft,69.65989778592647
-location__location_Chamrajpet,78.05203888384779
-location__location_Banashankari Stage II,81.81576465787401
-location__location_Indira Nagar,108.46191504929646
-location__location_Kodihalli,110.79018419918445
-location__location_Benson Town,113.1187147897927
-location__location_Rajaji Nagar,116.10739839967454
-location__location_Malleshwaram,124.67814793110234
-location__location_Bommenahalli,178.6412107268144
-location__location_Cunningham Road,453.03337922440716
+categories__furnishing_Unfurnished,-28.035501143906206
+categories__furnishing_Semi-Furnished,-13.610744708441961
+location__location_Yelahanka,-8.330402104598301
+location__location_KR Puram,-7.795532085369911
+location__location_Bellandur,-6.617053679591959
+location__location_Uttarahalli,-6.017467844667116
+location__location_Hebbal,-5.794711068562392
+location__location_Kengeri,-4.69611254924154
+location__location_Marathahalli,-4.13423926912268
+location__location_Electronic City,-3.6601902034775042
+location__location_Jayanagar,-3.639115528909449
+location__location_Sarjapur Road,-2.93146163240741
+location__location_HSR Layout,-2.2489724594135097
+location__location_Whitefield,-1.877044380620018
+numeric__bath,-0.36584074901554325
+numeric__parking,-0.3619426081304903
+numeric__age,0.018650024913126582
+numeric__bhk,0.3800384082645563
+numeric__balcony,1.0949407387601453
+location__location_Indiranagar,2.151050158306518
+location__location_Bannerghatta Road,2.2607502920234723
+location__location_Malleshwaram,3.975085687387952
+location__location_Koramangala,5.049236771361288
+location__location_Rajajinagar,5.649920468902879
+location__location_Banashankari,7.933855719396182
+location__location_JP Nagar,11.718022387829862
+categories__property_type_Independent House,14.104789702877222
+categories__property_type_Villa,33.89862606926585
+numeric__area,36.0102918025021

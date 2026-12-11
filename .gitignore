@@ -8,6 +8,7 @@ venv/
 # Raw Kaggle data is available from the URL documented in README.
 data/raw/*.csv
 archive (1)/*.csv
+archive (2)/*.csv
 data/processed/*
 models/*.pkl
 reports/model_results/test_predictions.csv
