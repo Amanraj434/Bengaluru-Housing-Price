@@ -2,6 +2,10 @@
 
 An end-to-end beginner project that predicts Bangalore home prices with a scikit-learn Linear Regression pipeline and a Streamlit application.
 
+## Live app
+
+Try the [Bengaluru House Price Predictor](https://bengaluru-housing-price-aman.streamlit.app/). It is deployed from this repository's `main` branch using `app/app.py`.
+
 ## Problem and objectives
 
 House prices depend on area, location, configuration, age, furnishing and property type. This project demonstrates data inspection, cleaning, feature preparation, leakage-safe training, evaluation, model interpretation and interactive prediction.
@@ -22,7 +26,7 @@ Python, pandas, NumPy, scikit-learn, Matplotlib, Seaborn, Joblib, Streamlit, Jup
 data/raw/             User-supplied source CSV (excluded from Git)
 notebooks/            Five guided analysis and modeling notebooks
 src/                  Cleaning, feature engineering, training and prediction
-models/               Serialized complete pipeline (generated locally)
+models/               Serialized pipeline used for local and deployed inference
 reports/figures/      Diagnostic and coefficient plots
 reports/model_results/ Held-out metrics and coefficients
 app/                  Streamlit interface
@@ -67,6 +71,8 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
+Install the additional analysis, notebook and test dependencies with `pip install -r requirements-dev.txt`.
+
 Copy the supplied dataset to `data/raw/house_prices_bangalore.csv`, then train and generate reports:
 
 ```bash
@@ -89,9 +95,9 @@ Training creates held-out prediction and residual charts plus a coefficient char
 
 ![Largest positive model coefficients](reports/figures/coefficients.png)
 
-## Screenshots
+## App
 
-The app is implemented in `app/app.py`. Capture and add a UI screenshot after launching the app locally.
+The Streamlit interface is implemented in `app/app.py`; the live deployment link is above.
 
 ## Tests
 
