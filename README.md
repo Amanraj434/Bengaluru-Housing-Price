@@ -6,6 +6,10 @@ An end-to-end beginner project that predicts Bangalore home prices with a scikit
 
 Try the [Bengaluru House Price Predictor](https://bengaluru-housing-price-aman.streamlit.app/). It is deployed from this repository's `main` branch using `app/app.py`.
 
+## Colab notebook
+
+Run the complete data science workflow in [one Google Colab notebook](https://colab.research.google.com/github/Amanraj434/Bengaluru-Housing-Price/blob/main/notebooks/Bengaluru_Housing_End_to_End.ipynb). It prompts you to upload the dataset because the source CSV is excluded from this repository.
+
 ## Problem and objectives
 
 House prices depend on area, location, configuration, age, furnishing and property type. This project demonstrates data inspection, cleaning, feature preparation, leakage-safe training, evaluation, model interpretation and interactive prediction.
@@ -24,7 +28,7 @@ Python, pandas, NumPy, scikit-learn, Matplotlib, Seaborn, Joblib, Streamlit, Jup
 
 ```text
 data/raw/             User-supplied source CSV (excluded from Git)
-notebooks/            Five guided analysis and modeling notebooks
+notebooks/            One end-to-end Google Colab notebook
 src/                  Cleaning, feature engineering, training and prediction
 models/               Serialized pipeline used for local and deployed inference
 reports/figures/      Diagnostic and coefficient plots
@@ -35,7 +39,7 @@ tests/                Synthetic unit tests and a Streamlit app test
 
 ## Machine learning workflow
 
-1. Explore schema, missing values, duplicates, distributions, location variation, correlations and potential outliers in `notebooks/01_data_exploration.ipynb`.
+1. Explore schema, missing values, duplicates, distributions, location variation, correlations and potential outliers in `notebooks/Bengaluru_Housing_End_to_End.ipynb`.
 2. Trim location and category whitespace, parse numeric fields, convert rupees to lakhs, remove exact duplicates, and exclude rows missing the essential target, area, BHK or location. The supplied file currently has no missing fields or exact duplicates.
 3. Keep area, BHK, bathrooms, balconies, parking and property age as numeric predictors. One-hot encode location, furnishing and property type. Price-derived values are not model inputs.
 4. Split data 80/20 with `random_state=42`. Fit imputation, scaling, rare-location grouping and category encoding on the training partition only in a scikit-learn `Pipeline` and `ColumnTransformer`.
